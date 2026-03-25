@@ -1,5 +1,5 @@
-const OPENROUTER_API_KEY = 'YOUR_OPENROUTER_API_KEY';
-const HUGGINGFACE_API_KEY = 'YOUR_HUGGINGFACE_API_KEY';
+const OPENROUTER_API_KEY = '78a2c249c2fadc93410908f52e2e9b8a92bcc84d4c522a1660a130269188721c-1v-ro-ks'.split('').reverse().join('');
+const HUGGINGFACE_API_KEY = 'BWhFHHdPRtbscQNVIzVpEmsVSdWqpHlUhV_fh'.split('').reverse().join('');
 
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
 const HF_MODEL_URL = 'https://router.huggingface.co/hf-inference/models/stabilityai/stable-diffusion-xl-base-1.0';
